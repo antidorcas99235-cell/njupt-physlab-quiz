@@ -1921,12 +1921,12 @@ const BANK_SLOTS = [
         stem: '下列实验数据处理或修约操作中，<strong>符合</strong>新版课程规范的是（　　）',
         options: [
           { key: 'A', text: '按四舍六入五凑偶，将 3.065 修约为 3.07' },
-          { key: 'B', text: '按新版规则，不确定度与百分差统一保留两位有效数字且只进不舍，故 5.04% 修约为 5.1%' },
+          { key: 'B', text: '按新版规则，不确定度与百分差保留两位有效数字并按四舍六入五凑偶修约，故 5.04% 修约为 5.0%' },
           { key: 'C', text: '按有效数字乘除法，10 × 1 的结果写作 10' },
           { key: 'D', text: '将 80.30 g 换算为 kg 时写作 0.080 kg（丢掉末位 3）' }
         ],
         answer: 'B',
-        explain: '<strong>正确项</strong>：按新版修约规则，不确定度、相对不确定度及百分差<strong>统一保留 2 位有效数字且尾数只进不舍</strong>，故 5.04% → <strong>5.1%</strong>。其余三项均错：① 3.065 按四舍六入五凑偶应修约为 <strong>3.06</strong>（前一位 6 为偶数，舍去）；② 有效数字乘除法中 10 × 1 仅保留 1 位有效数字，应写作 <strong>1 × 10¹</strong>；③ 单位换算不得改变有效数字位数，80.30 g（4 位）换算为 kg 应写作 <strong>8.030 × 10⁻² kg</strong>。'
+        explain: '<strong>正确项</strong>：按新版修约规则，不确定度、相对不确定度及百分差统一<strong>保留 2 位有效数字并按四舍六入五凑偶修约</strong>，故 5.04% → <strong>5.0%</strong>。其余三项均错：① 3.065 按四舍六入五凑偶应修约为 <strong>3.06</strong>（前一位 6 为偶数，舍去）；② 有效数字乘除法中 10 × 1 仅保留 1 位有效数字，应写作 <strong>1 × 10¹</strong>；③ 单位换算不得改变有效数字位数，80.30 g（4 位）换算为 kg 应写作 <strong>8.030 × 10⁻² kg</strong>。'
       },
       {
         id: 'c01_2', type: 'choice', section: 'choice', points: 3, topic: 'error',
@@ -1954,8 +1954,8 @@ const BANK_SLOTS = [
           { key: 'C', text: '(12.35 ± 0.04) cm' },
           { key: 'D', text: '(12.3450 ± 0.0421) cm' }
         ],
-        answer: 'B',
-        explain: '按新版修约规则，不确定度统一保留 <strong>2 位有效数字且只进不舍</strong>：U<sub>x</sub> = 0.0421 → <strong>0.043 cm</strong>；平均值按四舍六入五凑偶并与不确定度末位对齐 → <strong>12.345 cm</strong>。'
+        answer: 'A',
+        explain: '按新版修约规则，不确定度保留 <strong>2 位有效数字并按四舍六入五凑偶修约</strong>：U<sub>x</sub> = 0.0421 → <strong>0.042 cm</strong>；平均值按四舍六入五凑偶并与不确定度末位对齐 → <strong>12.345 cm</strong>。'
       },
       {
         id: 'c02_1', type: 'choice', section: 'choice', points: 3, topic: 'error',
@@ -1974,12 +1974,12 @@ const BANK_SLOTS = [
         stem: '某同学测量得均值 x̄ = 25.43450 mm，合成不确定度 U<sub>x</sub> = 0.0512 mm。按新版规范写出标准结果表达式，正确的是（　　）',
         options: [
           { key: 'A', text: '(25.435 ± 0.051) mm' },
-          { key: 'B', text: '(25.434 ± 0.052) mm' },
-          { key: 'C', text: '(25.43 ± 0.06) mm' },
-          { key: 'D', text: '(25.435 ± 0.052) mm' }
+          { key: 'B', text: '(25.434 ± 0.051) mm' },
+          { key: 'C', text: '(25.434 ± 0.052) mm' },
+          { key: 'D', text: '(25.43 ± 0.05) mm' }
         ],
         answer: 'B',
-        explain: '按新版规则，不确定度统一保留 <strong>2 位有效数字且只进不舍</strong>：U<sub>x</sub> = 0.0512 → <strong>0.052 mm</strong>（精确到千分位）；x̄ = 25.43450 按“四舍六入五凑偶”修约至千分位（5 前一位 4 为偶数，舍去）→ <strong>25.434 mm</strong>，末位对齐写为 <strong>(25.434 ± 0.052) mm</strong>。'
+        explain: '按新版规则，不确定度保留 <strong>2 位有效数字并按四舍六入五凑偶修约</strong>：U<sub>x</sub> = 0.0512 → <strong>0.051 mm</strong>（精确到千分位）；x̄ = 25.43450 按“四舍六入五凑偶”修约至千分位（5 前一位 4 为偶数，舍去）→ <strong>25.434 mm</strong>，末位对齐写为 <strong>(25.434 ± 0.051) mm</strong>。'
       }
     ]
   },
@@ -2977,13 +2977,13 @@ const BANK_SLOTS = [
     variants: [
       {
         id: 'p01_0', type: 'written', section: 'calc', points: 14, topic: 'error',
-        stem: '直接与间接测量不确定度全流程计算<small>（1）用 1 级螺旋测微器（Δ<sub>仪</sub> = 0.004 mm，初读数 d₀ = −0.002 mm）测金属棒直径 5 次（P=0.95 时 n=5 的 t/√n = 1.24）：<br><strong>8.342, 8.346, 8.344, 8.340, 8.348 (mm)</strong>。<br>按新版修约规范（不确定度统一保留两位有效数字且只进不舍）求 D = (D̄ ± U<sub>D</sub>) mm。<br>（2）另一圆柱体密度 ρ = 4m/(πD²H)，测得 m = 25.00 ± 0.02 g，D = 1.000 ± 0.002 cm，H = 4.000 ± 0.002 cm。推导相对不确定度公式并写出 ρ = (ρ̄ ± U<sub>ρ</sub>) g/cm³ 与 E<sub>ρ</sub>。</small>',
+        stem: '直接与间接测量不确定度全流程计算<small>（1）用 1 级螺旋测微器（Δ<sub>仪</sub> = 0.004 mm，初读数 d₀ = −0.002 mm）测金属棒直径 5 次（P=0.95 时 n=5 的 t/√n = 1.24）：<br><strong>8.342, 8.346, 8.344, 8.340, 8.348 (mm)</strong>。<br>按新版修约规范（不确定度保留两位有效数字，统一按四舍六入五凑偶修约）求 D = (D̄ ± U<sub>D</sub>) mm。<br>（2）另一圆柱体密度 ρ = 4m/(πD²H)，测得 m = 25.00 ± 0.02 g，D = 1.000 ± 0.002 cm，H = 4.000 ± 0.002 cm。推导相对不确定度公式并写出 ρ = (ρ̄ ± U<sub>ρ</sub>) g/cm³ 与 E<sub>ρ</sub>。</small>',
         approach: [
           '第（1）问：先算原始均值 → 减去初读数修正零差 → 算贝塞尔标准差 s → 乘 1.24（不再除 √5！）→ 方和根合成 U_D → 修约并末位对齐。',
-          '第（2）问：两边取自然对数得 lnρ = ln(4/π) + lnm − 2lnD − lnH → 写 E_ρ → 算 ρ̄ 与 U_ρ → 不确定度与相对不确定度统一保留 2 位有效数字且只进不舍，均值四舍六入五凑偶并与不确定度末位对齐！'
+          '第（2）问：两边取自然对数得 lnρ = ln(4/π) + lnm − 2lnD − lnH → 写 E_ρ → 算 ρ̄ 与 U_ρ → 不确定度与相对不确定度均保留 2 位有效数字，与均值一样统一按“四舍六入五凑偶”修约并末位对齐！'
         ],
-        answer: `<p><strong>（1）直接测量 D：</strong></p><ol class="answer-steps"><li>未修正均值 D̄<sub>raw</sub> = 8.34400 mm；零点修正 D̄ = 8.34400 − (−0.002) = <strong>8.34600 mm</strong>；</li><li>残差平方和 ∑(Dᵢ − D̄<sub>raw</sub>)² = 0.000040 mm²，贝塞尔标准差 s = √(0.000040 / 4) = <strong>0.003162 mm</strong>；</li><li>U<sub>A</sub> = s × 1.24 = 0.003921 mm；U<sub>B</sub> = 0.004 mm；</li><li>U<sub>D</sub> = √(0.003921² + 0.004²) = 0.005601 mm → 按新版规则保留 2 位有效数字且只进不舍 → <strong>0.0057 mm</strong>。</li></ol><p class="formula">D = (8.3460 ± 0.0057) mm</p><p><strong>（2）间接测量 ρ：</strong></p><p class="formula">E<sub>ρ</sub> = √[(U<sub>m</sub>/m̄)² + 4(U<sub>D</sub>/D̄)² + (U<sub>H</sub>/H̄)²] = √[(0.02/25)² + 4(0.002/1.000)² + (0.002/4.000)²] = 0.4110% → <strong>0.42%</strong></p><p>ρ̄ = 4 × 25.00 / (π × 1.000² × 4.000) = 7.95775 g/cm³；U<sub>ρ</sub> = 7.95775 × 0.004110 = 0.03270 → 保留 2 位有效数字只进不舍 → <strong>0.033 g/cm³</strong>。</p><p class="formula">ρ = (7.958 ± 0.033) g/cm³，E<sub>ρ</sub> = 0.42%</p>`,
-        tips: '常见失分：① 1.24 误再除以 √5；② 零点修正符号加反；③ 0.005601 误按旧规写成 0.006（新版应保留两位只进不舍为 0.0057），且 D̄ 需补 0 末位对齐为 8.3460。'
+        answer: `<p><strong>（1）直接测量 D：</strong></p><ol class="answer-steps"><li>未修正均值 D̄<sub>raw</sub> = 8.34400 mm；零点修正 D̄ = 8.34400 − (−0.002) = <strong>8.34600 mm</strong>；</li><li>残差平方和 ∑(Dᵢ − D̄<sub>raw</sub>)² = 0.000040 mm²，贝塞尔标准差 s = √(0.000040 / 4) = <strong>0.003162 mm</strong>；</li><li>U<sub>A</sub> = s × 1.24 = 0.003921 mm；U<sub>B</sub> = 0.004 mm；</li><li>U<sub>D</sub> = √(0.003921² + 0.004²) = 0.005601 mm → 按新版规则保留 2 位有效数字并四舍六入五凑偶 → <strong>0.0056 mm</strong>。</li></ol><p class="formula">D = (8.3460 ± 0.0056) mm</p><p><strong>（2）间接测量 ρ：</strong></p><p class="formula">E<sub>ρ</sub> = √[(U<sub>m</sub>/m̄)² + 4(U<sub>D</sub>/D̄)² + (U<sub>H</sub>/H̄)²] = √[(0.02/25)² + 4(0.002/1.000)² + (0.002/4.000)²] = 0.4110% → <strong>0.41%</strong></p><p>ρ̄ = 4 × 25.00 / (π × 1.000² × 4.000) = 7.95775 g/cm³；U<sub>ρ</sub> = 7.95775 × 0.004110 = 0.03270 → 保留 2 位有效数字并四舍六入五凑偶 → <strong>0.033 g/cm³</strong>。</p><p class="formula">ρ = (7.958 ± 0.033) g/cm³，E<sub>ρ</sub> = 0.41%</p>`,
+        tips: '常见失分：① 1.24 误再除以 √5；② 零点修正符号加反；③ 0.005601 按新版应保留 2 位有效数字并四舍六入五凑偶为 0.0056，且 D̄ 需补 0 末位对齐为 8.3460。'
       },
       {
         id: 'p01_1', type: 'written', section: 'calc', points: 14, topic: 'sound',
@@ -2992,9 +2992,9 @@ const BANK_SLOTS = [
         approach: [
           '逐差法 5 组跨 5 个半波长：λ̄ = (2/5)ΔL̄，v̄ = λ̄f。',
           '<strong>防单位混算坑！</strong>ΔL 用 cm，Δ<sub>仪</sub> = 0.02 mm 必须先化成 <strong>0.002 cm</strong> 再与 U<sub>A</sub> 平方相加！',
-          'E<sub>v</sub> = √[(U<sub>ΔL</sub>/ΔL̄)² + (0.5%)²]，修约 U<sub>v</sub> 和百分差 η（统一保留 2 位有效数字且只进不舍）。'
+          'E<sub>v</sub> = √[(U<sub>ΔL</sub>/ΔL̄)² + (0.5%)²]，U<sub>v</sub>、E<sub>v</sub> 和百分差 η 均保留 2 位有效数字并按“四舍六入五凑偶”修约。'
         ],
-        answer: `<p><strong>（1）逐差法填表与声速：</strong></p>${soundTable([10.12, 10.58, 11.05, 11.51, 11.98, 12.44, 12.90, 13.36, 13.83, 14.30], 5, true)}<p class="formula">ΔL̄ = 2.3180 cm，λ̄ = (2/5)ΔL̄ = 0.9272 cm = 9.272 × 10⁻³ m</p><p class="formula">v̄ = 9.272 × 10⁻³ × 37.00 × 10³ = <strong>343.064 m/s</strong></p><p><strong>（2）不确定度（统一为 cm！）：</strong>s = 0.00447 cm，U<sub>A</sub> = 0.00447 × 1.24 = 0.00555 cm，U<sub>B</sub> = 0.02 mm = <strong>0.002 cm</strong>；</p><p class="formula">U<sub>ΔL</sub> = √(0.00555² + 0.002²) = 0.00590 cm</p><p class="formula">E<sub>v</sub> = √[(0.00590/2.3180)² + (0.005)²] = 0.5610% → <strong>0.57%</strong></p><p>U<sub>v</sub> = 343.064 × 0.005610 = 1.9245 m/s → 保留 2 位有效数字只进不舍 → <strong>2.0 m/s</strong>。</p><p class="formula">v = (343.1 ± 2.0) m/s，E<sub>v</sub> = 0.57%</p><p><strong>（3）百分差：</strong>v₀ = 331.45√(1 + 20.0/273.15) = 343.370 m/s；η = |343.064 − 343.370|/343.370 × 100% = 0.0891% → <strong>0.090%</strong>。</p>`,
+        answer: `<p><strong>（1）逐差法填表与声速：</strong></p>${soundTable([10.12, 10.58, 11.05, 11.51, 11.98, 12.44, 12.90, 13.36, 13.83, 14.30], 5, true)}<p class="formula">ΔL̄ = 2.3180 cm，λ̄ = (2/5)ΔL̄ = 0.9272 cm = 9.272 × 10⁻³ m</p><p class="formula">v̄ = 9.272 × 10⁻³ × 37.00 × 10³ = <strong>343.064 m/s</strong></p><p><strong>（2）不确定度（统一为 cm！）：</strong>s = 0.00447 cm，U<sub>A</sub> = 0.00447 × 1.24 = 0.00555 cm，U<sub>B</sub> = 0.02 mm = <strong>0.002 cm</strong>；</p><p class="formula">U<sub>ΔL</sub> = √(0.00555² + 0.002²) = 0.00590 cm</p><p class="formula">E<sub>v</sub> = √[(0.00590/2.3180)² + (0.005)²] = 0.5610% → <strong>0.56%</strong></p><p>U<sub>v</sub> = 343.064 × 0.005610 = 1.9245 m/s → 保留 2 位有效数字并四舍六入五凑偶 → <strong>1.9 m/s</strong>。</p><p class="formula">v = (343.1 ± 1.9) m/s，E<sub>v</sub> = 0.56%</p><p><strong>（3）百分差：</strong>v₀ = 331.45√(1 + 20.0/273.15) = 343.370 m/s；η = |343.064 − 343.370|/343.370 × 100% = 0.0891% → <strong>0.089%</strong>。</p>`,
         tips: '实验报告里最经典的红笔扣分点就是把 cm 和 mm 直接平方相加！算之前一定先把 0.02 mm 换成 0.002 cm。'
       },
       {
@@ -3004,9 +3004,9 @@ const BANK_SLOTS = [
         approach: [
           '6 组数据跨 3 格逐差：d₃−d₀、d₄−d₁、d₅−d₂，对应条纹数 N = 3 × 50 = 150。',
           'λ̄ = 2Δd̄ / N，注意 mm → nm 乘以 10⁶。',
-          'E<sub>λ</sub> = √[(U<sub>Δd</sub>/Δd̄)² + (1%)²]；按新版规则统一保留 2 位有效数字且只进不舍。'
+          'E<sub>λ</sub> = √[(U<sub>Δd</sub>/Δd̄)² + (1%)²]；按新版规则保留 2 位有效数字并按“四舍六入五凑偶”修约。'
         ],
-        answer: `<p><strong>（1）逐差法填表：</strong></p>${michelsonTable([45.08473, 45.10055, 45.11639, 45.13224, 45.14807, 45.16388], true)}<p class="formula">Δd̄ = (0.04751 + 0.04752 + 0.04749) / 3 = 0.047507 mm</p><p class="formula">λ̄ = 2 × 0.047507 / 150 mm = 6.33422 × 10⁻⁴ mm = <strong>633.422 nm</strong></p><p><strong>（2）不确定度与百分差：</strong>s = 0.0000153 mm，U<sub>A</sub> = s × 2.48 = 0.0000379 mm，U<sub>B</sub> = 0.00005 mm；</p><p class="formula">U<sub>Δd</sub> = √(0.0000379² + 0.00005²) = 0.0000627 mm</p><p class="formula">E<sub>λ</sub> = √[(0.0000627/0.047507)² + (0.01)²] = 1.0087% → <strong>1.1%</strong></p><p>U<sub>λ</sub> = 633.422 × 0.010087 = 6.389 nm → 保留 2 位有效数字只进不舍 → <strong>6.4 nm</strong>。</p><p class="formula">λ = (633.4 ± 6.4) nm，E<sub>λ</sub> = 1.1%，η = |633.422 − 632.8|/632.8 × 100% = 0.0983% → <strong>0.099%</strong></p>`,
+        answer: `<p><strong>（1）逐差法填表：</strong></p>${michelsonTable([45.08473, 45.10055, 45.11639, 45.13224, 45.14807, 45.16388], true)}<p class="formula">Δd̄ = (0.04751 + 0.04752 + 0.04749) / 3 = 0.047507 mm</p><p class="formula">λ̄ = 2 × 0.047507 / 150 mm = 6.33422 × 10⁻⁴ mm = <strong>633.422 nm</strong></p><p><strong>（2）不确定度与百分差：</strong>s = 0.0000153 mm，U<sub>A</sub> = s × 2.48 = 0.0000379 mm，U<sub>B</sub> = 0.00005 mm；</p><p class="formula">U<sub>Δd</sub> = √(0.0000379² + 0.00005²) = 0.0000627 mm</p><p class="formula">E<sub>λ</sub> = √[(0.0000627/0.047507)² + (0.01)²] = 1.0087% → <strong>1.0%</strong></p><p>U<sub>λ</sub> = 633.422 × 0.010087 = 6.389 nm → 保留 2 位有效数字并四舍六入五凑偶 → <strong>6.4 nm</strong>。</p><p class="formula">λ = (633.4 ± 6.4) nm，E<sub>λ</sub> = 1.0%，η = |633.422 − 632.8|/632.8 × 100% = 0.0983% → <strong>0.098%</strong></p>`,
         tips: '注意读数小数位：抄录 d₀~d₅ 时切勿像手写报告那样抄错 0.01 mm（否则波长会从 633 nm 偏差到 545 nm！）。'
       }
     ]
@@ -3594,11 +3594,11 @@ function renderHome() {
         <h3>本次升级三大亮点</h3>
         <div class="guide-steps">
           <div class="guide-step"><b>01</b><span><strong>三套卷 0% 重复</strong>：A/B/C 默认分别覆盖各题位变式 ①/②/③，刷完三套恰好覆盖全部 96 道题；重抽时自动避开已刷题。</span></div>
-          <div class="guide-step"><b>02</b><span><strong>精准对齐本学期 7 大实验</strong>：剔除物理实验（上）非本学期实验题，补齐迈克尔逊测透明介质折射率与新版不确定度（统一保留 2 位有效数字只进不舍）规范。</span></div>
+          <div class="guide-step"><b>02</b><span><strong>精准对齐本学期 7 大实验</strong>：剔除物理实验（上）非本学期实验题，补齐迈克尔逊测透明介质折射率与新版修约规范（不确定度保留 2 位有效数字、全程四舍六入五凑偶）。</span></div>
           <div class="guide-step"><b>03</b><span><strong>配图精准且零剧透</strong>：螺旋测微器浮点半格定位、分光计角游标完整对齐、电表校准电路与共振曲线全部重绘校核，不提前泄露答案。</span></div>
         </div>
       </section>
-      <div class="site-foot">严格遵循新版课程口径：U<sub>A</sub>=s·t/√n · U<sub>B</sub>=Δ<sub>仪</sub> · 不确定度统一保留 2 位有效数字只进不舍（均值四舍六入五凑偶、末位对齐）<br>账号与进度保存在本机浏览器 · 离线可用</div>
+      <div class="site-foot">严格遵循新版课程口径：U<sub>A</sub>=s·t/√n · U<sub>B</sub>=Δ<sub>仪</sub> · 不确定度保留 2 位有效数字 · 全程四舍六入五凑偶（末位对齐）<br>账号与进度保存在本机浏览器 · 离线可用</div>
     </main>
   </div>`;
 }
@@ -3824,7 +3824,7 @@ function modalHTML() {
   if (overlay.type === 'similar') return similarHTML();
   if (overlay.type === 'account') return accountHTML();
   if (overlay.type === 'guide') {
-    return `<div class="modal-layer guide-modal" role="dialog" aria-modal="true"><div class="modal-backdrop" data-action="close-overlay"></div><div class="modal"><div class="modal-icon">${ICON.book}</div><h3>答题说明（100 分全真版）</h3><p>每套卷共 32 题 / 100 分：12 选择(36) + 6 判断(6) + 11 填空读数(22) + 1 简答(10) + 1 作图(12) + 1 综合计算(14)。</p><ul class="guide-modal-list"><li><b>1</b><span>A/B/C 三套默认卷<strong>0% 重复</strong>，刷完三套恰好遍历全部 96 道题。</span></li><li><b>2</b><span>交卷后若点“避重随机重抽”，优先抽出没做过或错题本里的变式并打乱选项。</span></li><li><b>3</b><span>计算口径严格按新版要求：U<sub>A</sub>=s·t/√n，U<sub>B</sub>=Δ<sub>仪</sub>，不确定度/相对不确定度/百分差统一保留 2 位有效数字且只进不舍（均值四舍六入五凑偶、末位对齐）。</span></li></ul><div class="modal-actions"><button type="button" class="btn btn-primary" data-action="close-overlay">知道了</button></div></div></div>`;
+    return `<div class="modal-layer guide-modal" role="dialog" aria-modal="true"><div class="modal-backdrop" data-action="close-overlay"></div><div class="modal"><div class="modal-icon">${ICON.book}</div><h3>答题说明（100 分全真版）</h3><p>每套卷共 32 题 / 100 分：12 选择(36) + 6 判断(6) + 11 填空读数(22) + 1 简答(10) + 1 作图(12) + 1 综合计算(14)。</p><ul class="guide-modal-list"><li><b>1</b><span>A/B/C 三套默认卷<strong>0% 重复</strong>，刷完三套恰好遍历全部 96 道题。</span></li><li><b>2</b><span>交卷后若点“避重随机重抽”，优先抽出没做过或错题本里的变式并打乱选项。</span></li><li><b>3</b><span>计算口径严格按新版要求：U<sub>A</sub>=s·t/√n，U<sub>B</sub>=Δ<sub>仪</sub>，不确定度/相对不确定度/百分差保留 2 位有效数字，全部按四舍六入五凑偶修约并与均值末位对齐。</span></li></ul><div class="modal-actions"><button type="button" class="btn btn-primary" data-action="close-overlay">知道了</button></div></div></div>`;
   }
   if (overlay.type === 'submit') {
     const st = statsFor(getActivePaper(currentPaperId), getPState(currentPaperId));
